@@ -1,0 +1,10 @@
+<linker>
+	<assembly fullname="Assembly-CSharp" preserve="all"/>
+	<assembly fullname="Assembly-CSharp-firstpass" preserve="all"/>
+	<assembly fullname="mscorlib">
+		<namespace fullname="System.Runtime.Serialization" preserve="all"/>
+		<namespace fullname="System.Runtime.Serialization.Formatters" preserve="all"/>
+		<namespace fullname="System.Runtime.Serialization.Formatters.Binary" preserve="all"/>
+		<type fullname="System.Collections.Generic.List`1" preserve="all"/>
+	</assembly>
+</linker>
